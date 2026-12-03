@@ -70,6 +70,21 @@
     "upstream": "https://github.com/DeanChensj/jiangshan-map"
   },
   {
+    "id": "botstest",
+    "name": "BotsTest",
+    "url": "https://botstest.com/",
+    "description": "机器人与具身智能参考目录，可浏览学习路线、模型、数据集与评测基准，并回溯机型规格出处。",
+    "category": "AI 与教学",
+    "icon": "BT",
+    "color": "teal",
+    "tags": [
+      "具身智能",
+      "机器人学习",
+      "数据发现"
+    ],
+    "status": "已核验"
+  },
+  {
     "id": "aibuddy",
     "name": "AI 学伴",
     "url": "https://aibuddy.top/",
